@@ -1,5 +1,5 @@
 import './App.css';
-import Nav from './components/learning-router/Nav';
+import Transitions from './components/transitions/Transitions';
 
 function App() {
   return (
@@ -19,7 +19,8 @@ function App() {
       {/* <Button /> */}
       {/* <MyButton />s */}
       {/* <MyHeader /> */}
-      <Nav />
+      {/* <Nav /> */}
+      <Transitions />
     </div>
   );
 }
