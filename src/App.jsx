@@ -1,5 +1,5 @@
 import './App.css';
-import Transitions from './components/transitions/Transitions';
+import LearningSass from './components/learning-sass/LearningSass';
 
 function App() {
   return (
@@ -20,7 +20,8 @@ function App() {
       {/* <MyButton />s */}
       {/* <MyHeader /> */}
       {/* <Nav /> */}
-      <Transitions />
+      {/* <Transitions /> */}
+      <LearningSass />
     </div>
   );
 }
