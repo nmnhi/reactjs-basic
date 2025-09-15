@@ -1,5 +1,5 @@
 import './App.css';
-import LearningSass from './components/learning-sass/LearningSass';
+import Cleanup from './components/hooks/use-effect/Cleanup';
 
 function App() {
   return (
@@ -21,7 +21,11 @@ function App() {
       {/* <MyHeader /> */}
       {/* <Nav /> */}
       {/* <Transitions /> */}
-      <LearningSass />
+      {/* <LearningSass /> */}
+      {/* <Timer /> */}
+      {/* <OnlyFirstRender /> */}
+      {/* <DependenciesVariable /> */}
+      <Cleanup />
     </div>
   );
 }
